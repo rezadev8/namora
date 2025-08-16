@@ -120,7 +120,7 @@ export async function generateName(
     baseUrl:
       appConfig?.provider === "ollama"
         ? appConfig?.ollamaUrl || "http://localhost:11434"
-        : "https://api.openai.com/v1",
+        : appConfig?.baseUrl || "https://api.openai.com/v1",
     model: appConfig?.model || "",
     apiKey: appConfig?.apiKey,
   };

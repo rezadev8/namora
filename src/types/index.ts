@@ -14,6 +14,7 @@ export interface AppConfig {
   apiKey?: string;
   // Ollama config
   ollamaUrl?: string;
+  baseUrl?:string
 }
 
 export interface OllamaModel {

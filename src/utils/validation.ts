@@ -30,7 +30,7 @@ export function validateCount(count: number): boolean {
   return count > 0 && count <= 10;
 }
 
-export function validateOllamaUrl(url: string): boolean {
+export function validateUrl(url: string): boolean {
   try {
     new URL(url);
     return true;
